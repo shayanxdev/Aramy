@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080706">
+    <title>ARAM UNIVERSE ✨</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <div class="background-glow"></div>
+
+    <!-- INTRO -->
+    <section class="intro" id="intro">
+        <div class="intro-content">
+            <span class="intro-star">✦</span>
+            <h1>ARAM UNIVERSE</h1>
+            <p>یه دنیای کوچولو فقط برای تو...</p>
+            <button id="startBtn">ورود به دنیای من ✨</button>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="mainContent">
+
+        <header class="header">
+            <div class="logo">A<span>.</span></div>
+            <div class="header-label">A LITTLE WORLD FOR YOU</div>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-decoration">✧</div>
+
+            <span class="eyebrow">WELCOME TO YOUR UNIVERSE</span>
+
+            <h1>
+                سلام خانوم<br>
+                <span>کوچولووو</span> ❤️
+            </h1>
+
+            <p>
+                اینجا یه گوشه‌ی کوچیک از دنیامه
+                که فقط برای تو ساخته شده
+            </p>
+
+            <div class="hero-scroll">
+                <span></span>
+                یکم بیا پایین‌تر
+            </div>
+        </section>
+
+        <!-- STORY -->
+        <section class="section story-section">
+            <div class="section-heading">
+                <span>01 / OUR LITTLE STORY</span>
+                <h2>یه چیزی باید بهت بگم...</h2>
+            </div>
+
+            <div class="story-card">
+                <div class="card-number">01</div>
+                <div class="card-icon">🌙</div>
+                <h3>اول از همه...</h3>
+                <p>
+                    می‌دونم دیشب اونجوری که باید بهت شب بخیر نگفتم
+                    و این یکی از اون کارایی بود که نباید یادم می‌رفت.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <div class="card-number">02</div>
+                <div class="card-icon">💗</div>
+                <h3>ولی یه چیزی رو بدون</h3>
+                <p>
+                    حتی اگه بعضی وقتا حواسم پرت بشه،
+                    این دلیل نمی‌شه که تو برام مهم نباشی.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <div class="card-number">03</div>
+                <div class="card-icon">✨</div>
+                <h3>یه قول کوچولو</h3>
+                <p>
+                    قول می‌دم بیشتر حواسم به چیزای کوچیکی باشه
+                    که برای تو مهمن.
+                </p>
+            </div>
+        </section>
+
+        <!-- LETTER -->
+        <section class="section letter-section">
+            <div class="section-heading">
+                <span>02 / A LITTLE LETTER</span>
+                <h2>این نامه مال توئه</h2>
+            </div>
+
+            <div class="letter">
+                <div class="letter-top">FOR MY LITTLE LOVE</div>
+
+                <div class="letter-icon">💌</div>
+
+                <h2>آرام جونمم</h2>
+
+                <p>
+                    شاید یه شب بخیر ساده چیز بزرگی به نظر نیاد،
+                    ولی وقتی پای تو وسط باشه حتی همین چیزای کوچیک
+                    هم برام اهمیت دارن.
+                </p>
+
+                <p>
+                    ببخشید که دیشب یادم رفت.
+                    نمی‌خوام فکر کنی فراموشت کردم،
+                    چون اصلاً اینطوری نیست.
+                </p>
+
+                <p>
+                    این سایت هم فقط یه بهونه بود
+                    که یه لبخند کوچولو روی لبت بیاد.
+                </p>
+
+                <div class="letter-sign">
+                    با کلی علاقه ❤️
+                    <br>
+                    از طرف شایان
+                </div>
+            </div>
+        </section>
+
+        <!-- GIFT -->
+        <section class="section gift-section">
+            <div class="section-heading">
+                <span>03 / YOUR LITTLE GIFT</span>
+                <h2>یه هدیه کوچولو</h2>
+            </div>
+
+            <div class="gift-box" id="giftBox">
+                <div class="gift-emoji">🎁</div>
+                <h3>این یکی رو باز کن!</h3>
+                <p>یه چیز کوچولو داخلشه...</p>
+                <button id="giftBtn">باز کردن هدیه</button>
+                <div class="gift-message" id="giftMessage">
+                    سورپرایز! تو خودت قشنگ‌ترین قسمت این دنیایی ❤️
+                </div>
+            </div>
+        </section>
+
+        <!-- SECRET -->
+        <section class="section secret-section">
+            <div class="section-heading">
+                <span>04 / A SECRET PLACE</span>
+                <h2>یه جای مخفی هم داریم...</h2>
+            </div>
+
+            <div class="secret-card">
+                <div class="secret-star" id="secretStar">✦</div>
+                <h3>ستاره‌ی مخفی</h3>
+                <p>شاید این ستاره یه راز داشته باشه...</p>
+                <span>۵ بار لمسش کن</span>
+            </div>
+        </section>
+
+        <!-- FINAL -->
+        <section class="final-section">
+            <div class="final-star">✧</div>
+            <span>END OF THIS LITTLE UNIVERSE</span>
+            <h2>همیشه لبخند بزن<br><span>خانوم کوچولو</span></h2>
+            <p>این دنیا با حضور تو قشنگ‌تره ❤️</p>
+            <div class="final-heart">♡</div>
+        </section>
+
+        <footer>
+            MADE WITH LOVE FOR ARAM
+            <br>
+            <span>© ARAM UNIVERSE 2026</span>
+        </footer>
+
+    </main>
+
+    <!-- SECRET MODAL -->
+    <div class="secret-modal" id="secretModal">
+        <div class="secret-box">
+
+            <button class="close-modal" id="closeModal">×</button>
+
+            <div class="secret-icon">✨</div>
+
+            <h2>یه راز کوچولو پیدا کردی!</h2>
+
+            <p>
+                خانوم کوچولووو، تبریک میگم!
+                بالاخره تونستی راز مخفی این دنیا رو پیدا کنی.
+            </p>
+
+            <div class="secret-code">
+                <span>رمز مخفی تو:</span>
+                <strong>ARAM-LOVE-2026</strong>
+            </div>
+
+            <p class="secret-hint">
+                حالا این رمز رو به شایان بگو...
+                خودش می‌دونه باید چیکار کنه! 🤭
+            </p>
+
+            <div class="secret-footer">Made with love ❤️</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
